@@ -1,5 +1,10 @@
 # Hermes Agent - Development Guide
 
+## AVA / OmniPulse — functional reintegration (only for AVA-bound missions)
+
+Reuse the [existing functional cherry-pick contract](https://github.com/SE87H/Omnipulse-TechPool/issues/67#issuecomment-7251034033) and resolve the [live workmap](https://github.com/SE87H/Omnipulse/blob/main/ANALYSIS/checkpoints/OMNIPULSE_LIVE_WORKMAP.syntokenik) and [function index](https://github.com/SE87H/Omnipulse/blob/main/INDEX.md) at the live owner by need. A blocked donor PR must not block a reusable function: extract only coherent missing code, tests, dependencies and provenance into an isolated current-owner worktree; test, countertest, integrate through the existing authorized process and verify native effect. Do not bulk cherry-pick, duplicate engines or bypass local security and review rules. AGENTS is a minimal sufficient entry with functional links, not a line-count target: no arbitrary line/byte/token cap; preserve protected semantics and handle measured host limits through linked surfaces. Existing repository-specific development instructions remain in force.
+
+
 Instructions for AI coding assistants and developers working on the hermes-agent codebase.
 
 **Never give up on the right solution.**
